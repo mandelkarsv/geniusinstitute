@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>lightGallery(document.getElementById('lightgallery'),{plugins:[lgZoom,lgThumbnail],download:false,selector:'a'}));
